@@ -42,22 +42,23 @@ class DrawScreen:
             if pygame.mouse.get_pressed()[0] == True:
                 self.colorval = 255
             elif pygame.mouse.get_pressed()[2] == True:
-                self.colorval = 0
+                self.board = np.full((self.pixel,self.pixel),0)
+                return
 
             if( i >=  0 and i < self.pixel and j >= 0 and j< self.pixel):
                 self.board[i][j] = self.colorval 
-                if ( i >= 1):
-                    self.board[i-1][j] += self.colorval * self.sidestrokestrength
-                    self.board[i-1][j] = min(self.board[i-1][j],self.colorval)
-                if ( i < self.pixel-1):
-                    self.board[i+1][j] += self.colorval * self.sidestrokestrength
-                    self.board[i+1][j] = min(self.board[i+1][j],self.colorval)
-                if ( j >= 1):
-                    self.board[i][j-1] += self.colorval * self.sidestrokestrength
-                    self.board[i][j-1] = min(self.board[i][j-1],self.colorval)
-                if ( j < self.pixel-1):
-                    self.board[i][j+1] += self.colorval * self.sidestrokestrength
-                    self.board[i][j+1] = min(self.board[i][j+1],self.colorval)
+                # if ( i >= 1):
+                #     self.board[i-1][j] += self.colorval * self.sidestrokestrength
+                #     self.board[i-1][j] = min(self.board[i-1][j],self.colorval)
+                # if ( i < self.pixel-1):
+                #     self.board[i+1][j] += self.colorval * self.sidestrokestrength
+                #     self.board[i+1][j] = min(self.board[i+1][j],self.colorval)
+                # if ( j >= 1):
+                #     self.board[i][j-1] += self.colorval * self.sidestrokestrength
+                #     self.board[i][j-1] = min(self.board[i][j-1],self.colorval)
+                # if ( j < self.pixel-1):
+                #     self.board[i][j+1] += self.colorval * self.sidestrokestrength
+                #     self.board[i][j+1] = min(self.board[i][j+1],self.colorval)
             
     def run(self,model = None,categories = None):
         self.setMessage("hello")
