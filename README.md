@@ -78,3 +78,24 @@ Data processing:
 ### Install dependencies
 ```python
 pip install torch pygame
+```
+###Example
+![Airplane](images/airplane.png)
+![Alarm](images/alram.png)
+![Angel](images/angel.png)
+![Apple](images/apple.png)
+![Banana](images/banana.png)
+![Bicycle](images/bicycle.png)
+![Broom](images/brrom.png)
+
+
+
+
+
+
+
+
+
+
+
+
